@@ -14,6 +14,8 @@ I hold a B.S. in Computer Science from Arkansas State University (December 2026)
 | [Job Application Tracker](https://github.com/Anmolkhadka797/job-application-tracker) | Application pipeline tracking with a REST API, persistence, and automated tests | Python, Flask, SQLite, pytest |
 | [Study Planner](https://github.com/Anmolkhadka797/study-planner) | Browser-based task management, course progress, and focus timer | JavaScript, HTML, CSS |
 
+**Live demos:** [Lock-In frontend](https://anmolkhadka797.github.io/Lockin/) (demo data only) · [Study Planner](https://anmolkhadka797.github.io/study-planner/)
+
 Each repository contains setup instructions, project details, and verification steps.
 
 ## Technical skills
